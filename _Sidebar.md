@@ -1,5 +1,5 @@
 **Projektvision**
-* [Zusammenfassung] 
+* [Zusammenfassung] (https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Projektvision)
 * [Personas]
 
 **Anforderungen**
