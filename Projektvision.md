@@ -10,7 +10,7 @@ Schulen und Universitäten neigen immer häufiger dazu Schülern und Studenten L
 
 Die App gibt den Schülern und Studenten einen schnellen Überblick über zentrale Aspekte der Gruppen- und Projektorganisation und hilft diesen, erfolgreich Projekte bis ins Einzelne zu strukturieren.
 
-Die App muss für die gängigen mobilen Geräte verfügbar sein.
+Die App wird für die gängigsten Android-Geräte verfügbar sein, da Android-Geräte weiter verbreitet sind.
 
 &rarr; [Personas](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Personas)
 
