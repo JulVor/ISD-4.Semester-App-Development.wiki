@@ -11,26 +11,19 @@ Picture
 ## Akteure
 ID | Name | Beschreibung
 ---|------|-------------
-AC01 | Bezeichnung1 | Beschreibung1
-AC02 | Bezeichnung2 | Beschreibung2
-AC03 | Bezeichnung3 | Beschreibung3
-AC04 | Bezeichnung4 | Beschreibung4
+AC01 | Schüler/Student | Teilnehmer an einer Gruppenarbeit
+AC02 | Lehrer/Professor | Aufsicht über eine Gruppenarbeit
 
 ## Bestehende Systeme
 ID | Name | Beschreibung
 ---|------|-------------
-SYS01 | Name1 | Beschreibung1
-SYS02 | Name2 | Beschreibung2
-SYS03 | Name3 | Beschreibung3
-SYS04 | Name4 | Beschreibung4
+SYS01 | Kalender Server | Server eines Kalenderdienstleisters
 
 ## Geplante Systeme
 ID | Name | Beschreibung
 ---|------|-------------
-SYS01 | Name1 | Beschreibung1
-SYS02 | Name2 | Beschreibung2
-SYS03 | Name3 | Beschreibung3
-SYS04 | Name4 | Beschreibung4
+SYS02 | Android App | App für Android
+SYS03 | Chat Platform | Platform eines Chatdienstleisters
 
 &rarr; [Domäne](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Domaene)
 
