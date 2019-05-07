@@ -11,16 +11,13 @@
 
 ID | Name | Quelle | Akteure
 ---|------|--------|---------
-UC01 | [Name1] | [Quelle1] | [AC01]
-UC02 | [Name2] | [Quelle2] | [AC02]
-UC03 | [Name3] | [Quelle3] | [AC03]
-UC04 | [Name4] | [Quelle4] | [AC04]
-UC05 | [Name5] | [Quelle5] | [AC05]
-UC06 | [Name6] | [Quelle6] | [AC06]
-UC07 | [Name7] | [Quelle7] | [AC07]
-UC08 | [Name8] | [Quelle8] | [AC08]
-UC09 | [Name9] | [Quelle9] | [AC09]
-UC10 | [Name10] | [Quelle10] | [AC10]
+UC01 | [Projekte anlegen] | [Quelle1] | [AC01]
+UC02 | [Beitreten in ein Projekt] | [Quelle2] | [AC02]
+UC03 | [Kommunikation in einem Projekt] | [Quelle2] | [AC02]
+UC04 | [Anlegen und verwalten von Deadlines] | [Quelle3] | [AC03]
+UC05 | [Verwaltung von Dokumenten] | [Quelle4] | [AC04]
+UC06 | [Stundenplan- und Terminverwaltung] | [Quelle5] | [AC05]
+
 
 ToDo:
 
