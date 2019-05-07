@@ -6,7 +6,11 @@
 
 ---
 
-Text
+Schulen und Universitäten neigen immer häufiger dazu Schülern und Studenten Lerninhalte anhand von Gruppenarbeiten und Projekten zu vermitteln. Für Schüler und Studenten ist es aber oft noch schwierig sich strukturiert zu organisieren. Eine App für mobile Systeme kann eine Abhilfe für dieses Problem schaffen.  
+
+Die App gibt den Schülern und Studenten einen schnellen Überblick über zentrale Aspekte der Gruppen- und Projektorganisation und hilft diesen, erfolgreich Projekte bis ins Einzelne zu strukturieren.
+
+Die App muss für die gängigen mobilen Geräte verfügbar sein.
 
 &rarr; [Personas](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Personas)
 
