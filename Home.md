@@ -1,1 +1,2 @@
-Welcome to the ISD-4.Semester-App-Development wiki!
+Dieses Wiki beinhaltet das Konzept einer  
+Projektmanagement App für Schüler und Studenten.
