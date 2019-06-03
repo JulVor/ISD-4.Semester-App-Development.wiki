@@ -13,26 +13,24 @@
 * Bulletpoint1
 * Bulletpoint2
 
-### Betriebssysteme
+### Betriebssystem
 
-* Bulletpoint1
-* Bulletpoint2 
+* Android (endemisch) ab API 21
 
 ### Endgerätklassen
 
 * Hoch- und Querformat
-* Keine Optimierung für iPad
 * Keine Optimierung für hohe Displaygrößen 
 
 ### Umgebung
 
-* Bulletpoint1
-* Bulletpoint2
+* Prototyp (Dummydaten)
+* Testumgebung (CouchDB als Backend)
+* Produktivumgebung (Firebase Backend)
 
 ### Lokalisierung
 
-* Bulletpoint1
-* Bulletpoint2
+* Deutsch
 
 ### Fremdsoftware  
 
