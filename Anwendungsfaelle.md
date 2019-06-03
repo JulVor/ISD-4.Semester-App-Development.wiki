@@ -11,12 +11,12 @@
 
 ID | Name | Quelle | Akteure
 ---|------|--------|---------
-UC01 | [Projekte anlegen](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/ProjekteAnlegen) | [Quelle1] | [AC01]
-UC02 | [Beitreten in ein Projekt](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/BeitretenInEinProjekt) | [Quelle2] | [AC02]
-UC03 | [Kommunikation in einem Projekt](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/KommunikationInEinemProjekt) | [Quelle2] | [AC02]
-UC04 | [Anlegen und verwalten von Deadlines](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/AnlegenUndVerwaltenVonDeadlines) | [Quelle3] | [AC03]
-UC05 | [Verwaltung von Dokumenten](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/VerwaltungVonDokumenten) | [Quelle4] | [AC04]
-UC06 | [Stundenplan- und Terminverwaltung](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Stundenplan-UndTerminverwaltung) | [Quelle5] | [AC05]
+UC01 | [Projekte anlegen](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/UC01) | [Quelle1] | [AC01]
+UC02 | [Beitreten in ein Projekt](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/UC02) | [Quelle2] | [AC02]
+UC03 | [Kommunikation in einem Projekt](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/UC03) | [Quelle2] | [AC02]
+UC04 | [Anlegen und verwalten von Deadlines](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/UC04) | [Quelle3] | [AC03]
+UC05 | [Verwaltung von Dokumenten](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/UC05) | [Quelle4] | [AC04]
+UC06 | [Stundenplan- und Terminverwaltung](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/UC06) | [Quelle5] | [AC05]
 
 
 ToDo:
