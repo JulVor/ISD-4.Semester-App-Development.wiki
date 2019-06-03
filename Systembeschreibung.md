@@ -20,8 +20,9 @@
 
 ### Endgerätklassen
 
-* Bulletpoint1
-* Bulletpoint2
+* Hoch- und Querformat
+* Keine Optimierung für iPad
+* Keine Optimierung für hohe Displaygrößen 
 
 ### Umgebung
 
