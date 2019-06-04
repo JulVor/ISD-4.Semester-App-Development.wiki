@@ -14,8 +14,3 @@ Die App wird für die gängigsten Android-Geräte verfügbar sein, da Android-Ge
 
 &rarr; [Personas](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Personas)
 
-[Home](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Home) | 
-[Anforderungsquellen](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Anforderungsquellen) | 
-[Kontext](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Kontext) | 
-[Entwurfsentscheidungen](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Entwurfsentscheidungen) | 
-[Glossar](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Glossar)
