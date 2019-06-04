@@ -14,8 +14,8 @@ Daten | Quelle | Kommunikation | Datenformat | Details
 Gruppen (Chat) | [SYS01] | HTTP (REST) | JSON | /channel
 Dokumente | [SYS02] | HTTP (REST) | PNG/Docx/PDF | /documents
 Kalender | [SYS03] | HTTP (REST) | iCalendar / Google Calendar | Externe Quelle
-Deadlines | [SYS04] | HTTP X/Y | JSON | /deadlines
-Projekte | [SYS05] | HTTP X/Y | JSON | /projects
+Deadlines | [SYS04] | HTTP (REST) | JSON | /deadlines
+Projekte | [SYS05] | HTTP (REST) | JSON | /projects
 
 ### Dokumente
 
