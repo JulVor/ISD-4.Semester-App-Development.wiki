@@ -6,9 +6,9 @@
 
 ---------
 
-### Header1
+### Erstellen einer Deadline
 
-Erläuterung der Grafik
+Das folgende Modell zeigt das Anlegen und einer Gruppe und einer dazugehörigen Deadline
 
 ![new](https://user-images.githubusercontent.com/33896394/58914788-ad230480-871f-11e9-953d-a30663bcd9db.png)
 
