@@ -9,7 +9,7 @@
 ## Übersicht
 ID | Name 
 ---|-----
-SCR01 | [Name1] 
+SCR01 | Projekte
 SCR02 | [Name2] 
 SCR03 | [Name3]
 SCR04 | [Name4] 
