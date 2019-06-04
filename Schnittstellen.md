@@ -14,9 +14,8 @@ Daten | Quelle | Kommunikation | Datenformat | Details
 Gruppen (Chat) | [SYS01] | HTTP (REST) | JSON | /channel
 Dokumente | [SYS02] | HTTP (REST) | JSON/PNG/DocX/PDF | /documents
 Kalender | [SYS03] | HTTP (REST) | JSON | link?
-Datei4 | [SYS04] | HTTP X/Y | JSON/RSS | link?
-Datei5 | [SYS05] | HTTP X/Y | JSON/RSS | link?
-Datei6 | [SYS06] | HTTP X/Y | JSON/RSS | link?
+Deadlines | [SYS04] | HTTP X/Y | JSON | /deadlines
+Projekte | [SYS05] | HTTP X/Y | JSON/RSS | /projects
 
 ### Header
 
