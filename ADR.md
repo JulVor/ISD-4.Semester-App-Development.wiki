@@ -6,57 +6,57 @@
 
 ---
 
-## ADR01 Header 1  
+## ADR01 Clean Architecture als Makroarchitektur
 
 ### Kontext  
 
-Text
+Das Projekt soll in möglichst sauberer Arbeitsteilung umgesetzt werden.
 
 ### Entscheidungsbeschreibung
 
-Text
+Als Makroarchitektur des Projekts wird Clean Architecture eingesetzt.
 
 ### Konsequenzen  
 
-Text
+Die Umsetzung in Clean Architecture erleichtert die Zusammenarbeit und verbessert die Übersichtlichkeit und Wartbarkeit.
 
 ### Status  
 
-Akzeptiert / Nicht akzeptiert
+Akzeptiert
 
-## ADR02 Header 2  
+## ADR02 Anzeige der Deadlines beim starten der App
 
 ### Kontext  
 
-Text
+Die Deadlines sind von größter Wichtigkeit und Kernbestandteil der Applikation.
 
 ### Entscheidungsbeschreibung
 
-Text
+Bei wichtigen Projekten müssen die Deadlines jederzeit präsent sein. Daher werden diese beim starten der App dem Nutzer sofort ins Bewusstsein gerufen.
 
 ### Konsequenzen  
 
-Text
+Bei jedem Neustart der App werden die Deadlines aktualisiert.
 
 ### Status  
 
-Akzeptiert / Nicht akzeptiert
+Akzeptiert 
 
-## ADR03 Header 3  
+## ADR03 Jedes Projekt hat seine eigene Dokumentenverwaltung
 
 ### Kontext  
 
-Text
+Nutzer sollen die Möglichkeit haben Dokumente einem Projekt hinzuzufügen.
 
 ### Entscheidungsbeschreibung
 
-Text
+Einem Projekt direkt zugeordnete Dokumente gewährleisten eine hohe Übersichtlichkeit.
 
 ### Konsequenzen  
 
-Text
+Um auf die Dokumente zugreifen zu können, muss der Nutzer ein Projekt auswählen.
 
 ### Status  
 
-Akzeptiert / Nicht akzeptiert
+Akzeptiert
 
