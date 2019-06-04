@@ -9,6 +9,3 @@ Geht an einem städtischen Gymnasium zur Schule. Er ist sehr schüchtern und bes
 ### Ziele  
 
 Benötigt eine digitale Alternative mit seinen Klassenkameraden zu kommunizieren. Optimal wäre eine mobile Anwendung, da er sich gerne und oft mit seinem Smartphone beschäftigt.  
-
-[Home](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Home) | 
-[Anforderungsquellen](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Anforderungsquellen) | [Kontext](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Kontext) | [Entwurfsentscheidungen](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Entwurfsentscheidungen) | [Glossar](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Glossar)
