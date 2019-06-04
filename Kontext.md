@@ -23,9 +23,9 @@ SYS01 | Kalender Server | Server eines Kalenderdienstleisters
 ## Geplante Systeme
 ID | Name | Beschreibung
 ---|------|-------------
-SYS02 | Backend Server | Firebase
+SYS02 | Mobile Backend | Firebase
 SYS03 | Android App | App für Android
-SYS04 | Mobile Backend | Server für die zu erstellende App
+
 
 
 &rarr; [Domäne](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Domaene)
