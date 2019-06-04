@@ -6,17 +6,23 @@
 
 ---------
 
-### Header1  
+### Externe Daten abrufen
 
-Modellbeschreibung1
+Das folgende Modell zeigt den Abruf von Kalenderdaten.
 
 Picture1
 
-### Header2  
+### Nachrichtenstatus
 
-Modellbeschreibung2
+Das folgende Modell zeigt mögliche Stati von Nachrichten.
 
 Picture2
+
+### Deadlines anlegen
+
+Das folgende Modell beschreibt das Anlegen von Deadlines.
+
+Picture3
 
 &rarr; [Systembeschreibung](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Systembeschreibung)
 
