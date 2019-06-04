@@ -20,5 +20,3 @@ SCR08 | [Name8]
 SCR09 | [Name9]
 SCR010 | [Name10]  
 
-[Home](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Home) | 
-[Anforderungsquellen](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Anforderungsquellen) | [Kontext](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Kontext) | [Entwurfsentscheidungen](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Entwurfsentscheidungen) | [Glossar](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Glossar)
