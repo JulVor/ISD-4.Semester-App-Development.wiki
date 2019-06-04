@@ -15,8 +15,6 @@ SCR03 | Kalender
 SCR04 | Deadlines 
 SCR05 | Dokumente
 SCR06 | Projektübersicht
-SCR07 | [Name7]
-SCR08 | [Name8]
-SCR09 | [Name9]
-SCR010 | [Name10]  
+SCR07 | Einstellungen
+  
 
