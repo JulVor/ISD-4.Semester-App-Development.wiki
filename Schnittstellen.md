@@ -17,9 +17,9 @@ Kalender | [SYS03] | HTTP (REST) | iCalendar / Google Calendar | Externe Quelle
 Deadlines | [SYS04] | HTTP X/Y | JSON | /deadlines
 Projekte | [SYS05] | HTTP X/Y | JSON | /projects
 
-### Header
+### Dokumente
 
-Erläuterung
+Bei den Dokumenten werden möglichst viele unterschiedliche Datentypen unterstütz. 
 
 ### Header
 
