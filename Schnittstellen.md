@@ -6,8 +6,8 @@
 
 ---------
 
-Die App bezieht mehrere externe Daten von [SYS0X] und [SYS0Y]. SYS0X wird  
-mit CouchDB umgesetzt.
+Die App bezieht mehrere externe Daten von [SYS01] und [SYS03]. SYS01 wird  
+mit Firebase umgesetzt.
 
 Daten | Quelle | Kommunikation | Datenformat | Details
 ------|--------|---------------|-------------|--------
