@@ -11,8 +11,8 @@ mit CouchDB umgesetzt.
 
 Daten | Quelle | Kommunikation | Datenformat | Details
 ------|--------|---------------|-------------|--------
-Datei1 | [SYS01] | HTTP X/Y | JSON/RSS | link?
-Datei2 | [SYS02] | HTTP X/Y | JSON/RSS | link?
+Gruppen (Chat) | [SYS01] | HTTP (REST) | JSON | /channel
+Dokumente | [SYS02] | HTTP (REST) | JSON/PNG/DocX/PDF | /documents
 Datei3 | [SYS03] | HTTP X/Y | JSON/RSS | link?
 Datei4 | [SYS04] | HTTP X/Y | JSON/RSS | link?
 Datei5 | [SYS05] | HTTP X/Y | JSON/RSS | link?
