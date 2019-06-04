@@ -17,7 +17,7 @@ AC02 | Lehrer/Professor | Aufsicht über eine Gruppenarbeit
 ## Bestehende Systeme
 ID | Name | Beschreibung
 ---|------|-------------
-SYS01 | Kalender Server | Server eines Kalenderdienstleisters
+SYS01 | Calender Server | Server eines Kalenderdienstleisters
 
 
 ## Geplante Systeme
