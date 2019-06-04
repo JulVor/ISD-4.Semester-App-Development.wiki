@@ -1,6 +1,6 @@
 # PER05 Monika (15 Jahre)
 
-Picture
+![Monika](https://user-images.githubusercontent.com/33896394/58914171-23bf0280-871e-11e9-983b-d3d1540fed84.png)
 
 ### Details
 
