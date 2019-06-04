@@ -21,9 +21,6 @@ Projekte | [SYS05] | HTTP X/Y | JSON | /projects
 
 Bei den Dokumenten werden möglichst viele unterschiedliche Datentypen unterstütz. 
 
-### Header
-
-Erläuterung
 
 &rarr; [Bausteinsicht](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Bausteinsicht)
 
