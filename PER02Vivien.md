@@ -1,6 +1,6 @@
 # PER02 Vivien (18 Jahre)
 
-Picture
+![Vivien](https://user-images.githubusercontent.com/33896394/58914168-23266c00-871e-11e9-9a07-d403bacd714d.png)
 
 ### Details
 
