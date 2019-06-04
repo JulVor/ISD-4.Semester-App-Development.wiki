@@ -6,7 +6,7 @@
 
 ---------
 
-Picture
+![Kontext](https://user-images.githubusercontent.com/33896394/58914446-cecfbc00-871e-11e9-8d6b-314eeb089a2f.png)
 
 ## Akteure
 ID | Name | Beschreibung
