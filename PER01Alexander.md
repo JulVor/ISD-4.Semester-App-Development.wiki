@@ -1,6 +1,6 @@
 # PER01 Alexander (17 Jahre)  
 
-![Alexander Picture](https://drive.google.com/open?id=1wYa5atWbJwF5euhYfp9ZjM_RKQDX_jrr)
+![Alexander Picture](https://drive.google.com/file/d/1wYa5atWbJwF5euhYfp9ZjM_RKQDX_jrr/preview)
 
 ### Details
 
