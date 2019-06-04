@@ -10,11 +10,11 @@
 ID | Name 
 ---|-----
 SCR01 | Projekte
-SCR02 | [Name2] 
-SCR03 | [Name3]
-SCR04 | [Name4] 
-SCR05 | [Name5]
-SCR06 | [Name6]
+SCR02 | Chat
+SCR03 | Kalender
+SCR04 | Deadlines 
+SCR05 | Dokumente
+SCR06 | Projektübersicht
 SCR07 | [Name7]
 SCR08 | [Name8]
 SCR09 | [Name9]
