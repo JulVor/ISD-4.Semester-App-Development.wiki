@@ -10,5 +10,3 @@ Monika ist eine Schülerin in der 10. Klasse einer Hauptschule. Sie surft mit ih
 
 Monika wünscht sich eine Funktion, mit der sie ihre für Gruppenarbeiten vorbereiteten Inhalte in andere Sprachen übersetzen kann. Eine Anwendung für ihr Smartphone wäre optimal.
 
-[Home](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Home) | 
-[Anforderungsquellen](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Anforderungsquellen) | [Kontext](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Kontext) | [Entwurfsentscheidungen](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Entwurfsentscheidungen) | [Glossar](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Glossar)
