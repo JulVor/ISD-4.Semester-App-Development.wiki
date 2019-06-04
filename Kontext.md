@@ -25,6 +25,7 @@ ID | Name | Beschreibung
 ---|------|-------------
 SYS02 | Backend Server | Firebase
 SYS03 | Android App | App für Android
+SYS04 | Mobile Backend | 
 
 
 &rarr; [Domäne](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Domaene)
