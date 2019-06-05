@@ -3,10 +3,6 @@
 
 ---------
 
-[Erläuterungen](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Erlaeuterungen)  
-
----------
-
 ## Übersicht
 
 ID | Name | Quelle | Akteure
