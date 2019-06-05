@@ -4,9 +4,6 @@
 
 ---------
 
-[Erläuterungen](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Erlaeuterungen)  
-
----------
 
 ### Name und Organisationseinheit  
 
