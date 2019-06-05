@@ -2,10 +2,6 @@
 
 ---------
 
-[Erläuterungen](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Erlaeuterungen)  
-
----------
-
 Die App bezieht mehrere externe Daten von [SYS01] und [SYS03]. SYS01 wird  
 mit Firebase umgesetzt.
 
