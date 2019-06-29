@@ -7,8 +7,7 @@
 
 ### Name und Organisationseinheit  
 
-* Bulletpoint1
-* Bulletpoint2
+* Pan Planner
 
 ### Betriebssystem
 
@@ -22,12 +21,13 @@
 ### Umgebung
 
 * Prototyp (Dummydaten)
-* Testumgebung (CouchDB als Backend)
+* Testumgebung (Firebase als Backend)
 * Produktivumgebung (Firebase Backend)
 
 ### Lokalisierung
 
 * Deutsch
+* englisch
 
 ### Fremdsoftware  
 
@@ -37,8 +37,7 @@ Folgende Software von Drittherstellern soll eingesetzt werden:
 
 Verwaltung über   :
 
-* Bulletpoint1
-* Bulletpoint2
+* [built.gradle](https://github.com/JulVor/ISD-4.Semester-App-Development/blob/master/build.gradle) 
 
 &rarr; [Interne und externe Schnittstellen](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/Schnittstellen)
 
