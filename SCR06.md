@@ -20,6 +20,6 @@ Deadline.NewDeadline | Fristende | Deadline
 ---| Titel | title
 ---| Datum | date
 ---| Aufgabe | task
----| Chat | Chat
----| Kalender | Calendar
----| Dokumente | Documents
+Chat | Chat | Chat
+Calendar | Kalender | Calendar
+Documents | Dokumente | Documents
