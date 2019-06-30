@@ -12,7 +12,7 @@ Der konkrete Aufbau orientiert sich an Clean Architecture. Da die meisten Use Ca
 
 Die konkreten Entitäten und ViewModels sind im folgenden dargestellt:
 
-![entity](https://user-images.githubusercontent.com/33896394/60399461-d9864100-9b64-11e9-846a-79a7978701d1.png)
+![entitys](https://user-images.githubusercontent.com/33896394/60399570-a6dd4800-9b66-11e9-97a9-57dd2e1781cc.png)
 
 &rarr; [Detaillierte Abläufe](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/DetaillierteAblaeufe)
 
