@@ -6,7 +6,7 @@
 
 Erreichbar von | Navigiermöglichkeit zu
 ---|------
-Login(SCR01) | SCR03
+Login(SCR01) | SCR03, SCR09
 
 ### Anmerkungen
 
