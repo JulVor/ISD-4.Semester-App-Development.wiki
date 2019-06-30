@@ -10,7 +10,7 @@ SCR03, SCR04, SCR07 | SCR02, SCR03, SCR04, SCR07
 
 ### Anmerkungen
 
-Dient der Formulierung und Terminierung von Aufgaben.
+Dient der Visualisierung von Deadlines.
 
 ### Texte
 
