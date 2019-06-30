@@ -20,6 +20,6 @@ Chat | Chat | Chat
 ---| Projekt | Project
 ---| Benutzer | User
 ---| Nachricht | Message
----| Kalender | Calendar
----| Fristenden | Deadlines
----| Dokumente | Documents
+Calendar | Kalender | Calendar
+Deadlines | Fristenden | Deadlines
+Documents | Dokumente | Documents
