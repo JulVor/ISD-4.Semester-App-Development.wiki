@@ -4,7 +4,7 @@
 
 Erreichbar von | Navigiermöglichkeit zu
 ---|------
-SCR03, SCR05, SCR07 | SCR02, SCR04, SCR05, SCR07
+SCR03, SCR05, SCR07 | SCR02, SCR03, SCR05, SCR07
 
 ### Anmerkungen
 
