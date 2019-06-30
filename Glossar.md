@@ -1,7 +1,7 @@
 # Glossar / Abkürzungen  
 
 
-Begriff / ABkürzung | Definition | Bemerkung 
+Begriff / Abkürzung | Definition | Bemerkung 
 ---|------|-------
 Deadlines | Fristende | In diesem Fall für spezifische Aufgaben 
 Task | In sich geschlossene Aufgabe | Teil einer Deadline
