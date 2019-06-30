@@ -4,7 +4,7 @@
 
 ### Navigation
 
-Erreihbar von | Navigiermöglichkeit zu
+Erreichbar von | Navigiermöglichkeit zu
 ---|------
 Öffnen der App | SCR02
 
