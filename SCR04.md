@@ -17,6 +17,6 @@ Schlüssel | De | En
 Kalender | Kalender | Calendar
 ---| Projekt | Project
 ---| Treffen | meeting
----| Chat | Chat
----| Fristenden | Deadlines
----| Dokumente | Documents
+Chat | Chat | Chat
+Deadlines | Fristenden | Deadlines
+Documents | Dokumente | Documents
