@@ -12,7 +12,7 @@ Erläuterung der Grafik
 
 Die konkreten Entitäten und ViewModels sind im folgenden dargestellt:
 
-![entitys](https://user-images.githubusercontent.com/33896394/60399262-40eec180-9b62-11e9-9088-d5cf81cd37a2.png)
+![entitys](https://user-images.githubusercontent.com/33896394/60399409-20c00200-9b64-11e9-9fe2-8320377f7ad4.png)
 
 &rarr; [Detaillierte Abläufe](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/DetaillierteAblaeufe)
 
