@@ -8,7 +8,7 @@ SCR07 | SCR03, SCR04, SCR05, SCR07
 
 ### Anmerkungen
 
-Dient dem Hochladen von Dokumenten
+Dient dem Hochladen von Dokumenten.
 
 ### Texte
 
