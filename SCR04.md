@@ -16,8 +16,7 @@ Schlüssel | De | En
 ---|---|---
 Kalender | Kalender | Calendar
 ---| Projekt | Project
----| Benutzer | User
----| Nachricht | Message
+---| Treffen | meeting
 ---| Chat | Chat
 ---| Fristenden | Deadlines
 ---| Dokumente | Documents
