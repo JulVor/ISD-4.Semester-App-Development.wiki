@@ -21,6 +21,6 @@ Deadlines | Fristenden | Deadlines
 ---| offen | open
 ---| abgeschlossen | finished
 ---| Aufgabe | task
----| Chat | Chat
----| Kalender | Calendar
----| Dokumente | Documents
+Chat| Chat | Chat
+Calendar| Kalender | Calendar
+Documents| Dokumente | Documents
