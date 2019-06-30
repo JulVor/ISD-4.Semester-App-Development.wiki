@@ -4,7 +4,7 @@
 
 ### Navigation
 
-Erreihbar von | Navigiermöglichkeit zu
+Erreichbar von | Navigiermöglichkeit zu
 ---|------
 Login(SCR01) | SCR03, SCR04, SCR05, SCR07
 
