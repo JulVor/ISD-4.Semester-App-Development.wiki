@@ -6,7 +6,7 @@
 
 Erreichbar von | Navigiermöglichkeit zu
 ---|------
-Projektübersicht(SCR02) | SCR02, SCR04, SCR05, SCR07
+SCR02, SCR04, SCR05, SCR07 | SCR02, SCR04, SCR05, SCR07
 
 ### Anmerkungen
 
