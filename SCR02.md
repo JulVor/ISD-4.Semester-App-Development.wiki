@@ -1,4 +1,4 @@
-## SRC 02
+## SCR02 Projektübersicht
 
 ![SRC02](https://user-images.githubusercontent.com/50246025/60397624-2bbc6780-9b4f-11e9-83e0-1a8b716a3724.png)
 
@@ -6,16 +6,16 @@
 
 Erreihbar von | Navigiermöglichkeit zu
 ---|------
-Öffnen der App | SCR02
+Login(SCR01) | SCR03, SCR04, SCR05, SCR07
 
 ### Anmerkungen
 
-Dient der Authentifizierung und zur Navigation in die [Projektübersicht](https://github.com/JulVor/ISD-4.Semester-App-Development/wiki/SCR02)
+Dient dem Anlegen von Projekten und dem navigieren zwischen diesen.
 
 ### Texte
 
 Schlüssel | De | En
 ---|---|---
-Login | Login | Login
----| Benutzername | Username
----| Passwort | Password
+Projektübersicht | Projektübersicht | Projectoverview
+---| Projekt | Project
+
