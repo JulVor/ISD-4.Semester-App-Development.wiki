@@ -6,3 +6,7 @@
 Erreihbar von | Navigiermöglichkeit zu
 ---|------
 Öffnen der App | SRC02
+
+### Anmerkungen
+
+Dient der Authentifizierung und zur Navigation in die Projektübersicht
