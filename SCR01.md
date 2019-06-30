@@ -1,1 +1,8 @@
-![SRC01](https://user-images.githubusercontent.com/50246025/60397623-2b23d100-9b4f-11e9-8120-948ac4acf057.png)
+## SCR01 Login
+
+![SRC01](https://user-images.githubusercontent.com/50246025/60397826-5d363280-9b51-11e9-9a5e-7d7d8278545c.png)
+
+## Navigation
+Erreihbar von | Navigiermöglichkeit zu
+---|------
+Öffnen der App | SRC02
